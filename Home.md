@@ -1,4 +1,4 @@
-Welcome to the efficiency-nodes-comfyui wiki!
+# Welcome to the efficiency-nodes-comfyui wiki!
 
 All suggestions for improvements and any help on same appreciated. Do share your feedback and outcome in Discord channel for same.
 
