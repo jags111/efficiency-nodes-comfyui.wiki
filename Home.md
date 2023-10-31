@@ -4,6 +4,6 @@ All suggestions for improvements and any help on same appreciated. Do share your
 
 Welcome to this wiki, do not hesitate to make suggestions by filing a [feature request](https://github.com/jags111/efficiency-nodes-comfyui/issues/new?assignees=&labels=type%3A+%F0%9F%A4%9A+feature+request&projects=jags111/1&template=feature_request.yml&title=%5Bfeat%5D+) if you need a guide on a specific node/workflow.
 
-[Examples](https://github.com/jags111/efficiency-nodes-comfyui/wiki/Examples)
-[Debugging](https://github.com/jags111/efficiency-nodes-comfyui/wiki/Debugging)
-[Nodes](https://github.com/jags111/efficiency-nodes-comfyui/wiki/Nodes)
+[Examples](https://github.com/jags111/efficiency-nodes-comfyui/wiki/Examples) <br>
+[Debugging](https://github.com/jags111/efficiency-nodes-comfyui/wiki/Debugging)<br>
+[Nodes](https://github.com/jags111/efficiency-nodes-comfyui/wiki/Nodes)<br>
