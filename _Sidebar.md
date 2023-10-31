@@ -1,3 +1,3 @@
 # Efficiency Nodes
 
-[https://github.com/jags111/efficiency-nodes-comfyui/wiki](HOME)
+* Home (a href="[https://github.com/jags111/efficiency-nodes-comfyui/wiki]")
