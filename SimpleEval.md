@@ -16,7 +16,7 @@ The Evaluate Integers, Floats, and Strings nodes
 now employ the SimpleEval library, enabling secure 
 creation and execution of custom Python expressions.<br>
 
-[SimpleEval]((https://github.com/danthedeckie/simpleeval) )<br>
+-[SimpleEval](https://github.com/danthedeckie/simpleeval) <br>
 
 Below is a short list of what is possible.<br>
 ______________________________________________<br>
