@@ -13,4 +13,5 @@ Welcome to this wiki, do not hesitate to make suggestions by filing a [feature r
 [Nodes](https://github.com/jags111/efficiency-nodes-comfyui/wiki/Nodes)<br>
 - [Simple Eval](https://github.com/jags111/efficiency-nodes-comfyui/wiki/SimpleEval)<br>
 - [Image Overlay](https://github.com/jags111/efficiency-nodes-comfyui/wiki/Image_overlay)<br>
+- [Tiled sampler](https://github.com/jags111/efficiency-nodes-comfyui/wiki/TiledSampler)<br>
 - 
