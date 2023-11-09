@@ -7,3 +7,4 @@
 [Debugging](https://github.com/jags111/efficiency-nodes-comfyui/wiki/Debugging)<br>
 [Nodes](https://github.com/jags111/efficiency-nodes-comfyui/wiki/Nodes)<br>
 - [Simple Eval](https://github.com/jags111/efficiency-nodes-comfyui/wiki/SimpleEval)<br>
+- [Image Overlay](https://github.com/jags111/efficiency-nodes-comfyui/wiki/Image_overlay)<br>
