@@ -42,7 +42,7 @@ ______________________________________________<br>
 * Greater Than Comparison: a > b > c
 * Less Than Comparison: a < b < c
 * Equal To Comparison: a == b == c
-* Not Equal To Comparison: a != b != c
+* Not Equal To Comparison: a != b != c <br>
 ______________________________________________<br>
 
 **"EVALUATE STRINGS" NODE EXPRESSION EXAMPLES:**<br>
@@ -66,5 +66,6 @@ ______________________________________________<br>
 * Split: a.split(' ') + b.split(' ') + c.split(' ')
 * Zero Fill: a.zfill(5) + b.zfill(5) + c.zfill(5)
 * Slice: a[:5] + b[:5] + c[:5]
-* Reverse: a[::-1] + b[::-1] + c[::-1]
+* Reverse: a[::-1] + b[::-1] + c[::-1]  <br>
 ______________________________________________<br>
+
